@@ -8,9 +8,13 @@
 
 ### Stage 2
 ``Program Model Development``: stakeholder analysis; program review; program boundary analysis; lifecycle analysis; logic model; pathway model; evaluation scope; program-system links; reflection and synthesis; qualitative interviews with program staff, faculty and students.
+- [logic model](https://iu.box.com/s/vhkn92j0p5ymf5pc0qmy5eike12mfz17)
+- [pathway model](https://iu.box.com/s/4h0nn41kbp2jpd17lhg7upigkz90nkdp)
+- [stakeholders](https://iu.box.com/s/dkynzhiabzj250ibva67rf2wvk4xmfqd)
 
 ### Stage 3
 ``Evaluation Plan Creation``: articulate evaluation purpose; write evaluation questions that reflect program purpose; develop measurements and measures plan; develop sampling plan; develop evaluation design, data management plan, analysis plan, reporting plan, and implementation timeline.
+- [institutional data report](https://www.evernote.com/l/AFLevCrwjYZIDam3TMpJFEowJmogy6UkNXg)
 
 ## **Phase 2** (Year 2-4)
 ### Stage 1

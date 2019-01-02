@@ -16,6 +16,12 @@
 ``Evaluation Plan Creation``: articulate evaluation purpose; write evaluation questions that reflect program purpose; develop measurements and measures plan; develop sampling plan; develop evaluation design, data management plan, analysis plan, reporting plan, and implementation timeline.
 - [institutional data report](https://www.evernote.com/l/AFLevCrwjYZIDam3TMpJFEowJmogy6UkNXg)
 
+### Qualtrics Links
+- [Most Significant Story Survey](https://iu.co1.qualtrics.com/jfe/form/SV_8cvcH5FqMPf1VOt) - send to NRT fellows, affiliates and faculty
+- [Evaluation Committee](https://iu.co1.qualtrics.com/jfe/form/SV_5ovQdpE5tRHdkot)
+- [Event Survey](https://iu.co1.qualtrics.com/jfe/form/SV_b9308S8G6zDxYpL)
+- [Colloquium Series](https://iu.co1.qualtrics.com/jfe/form/SV_b9308S8G6zDxYpL) -  available to all attendees of Colloquia 
+
 ## **Phase 2** (Year 2-4)
 ### Stage 1
 ``Implementation Preparation`` (Year 2). Review and adjust goals vis a vis program model; address ethical issues, evaluation roles and staffing; set up data collection and management; conduct pilot tests.

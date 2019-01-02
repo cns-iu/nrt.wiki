@@ -19,7 +19,6 @@
 ### Qualtrics Links
 - [Most Significant Story Survey](https://iu.co1.qualtrics.com/jfe/form/SV_8cvcH5FqMPf1VOt) - send to NRT fellows, affiliates and faculty
 - [Evaluation Committee](https://iu.co1.qualtrics.com/jfe/form/SV_5ovQdpE5tRHdkot)
-- [Event Survey](https://iu.co1.qualtrics.com/jfe/form/SV_b9308S8G6zDxYpL)
 - [Colloquium Series](https://iu.co1.qualtrics.com/jfe/form/SV_b9308S8G6zDxYpL) -  available to all attendees of Colloquia 
 
 ## **Phase 2** (Year 2-4)

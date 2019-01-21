@@ -2,6 +2,9 @@
 `Last Modified`: 12/29/18
 
 [CNS Wiki site](https://github.com/cns-iu/center-management/wiki/NRT)
+
+[Running Meeting Notes](https://docs.google.com/document/d/1AFgCNTZTLhDPGEY0zi0rfQ1ZZBnrChWoboUhzvb_Kv0/edit?usp=sharing)
+
 ## Phase 1 (Year 1)
 ### Stage 1
 ``Preparation``: context analysis; develop internal MOU; identify internal stakeholders; identify working group(s); assess available data resources and evaluation capacity/readiness.

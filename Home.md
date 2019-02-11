@@ -9,7 +9,11 @@
 
 [Budget Estimates](https://docs.google.com/document/d/1AFgCNTZTLhDPGEY0zi0rfQ1ZZBnrChWoboUhzvb_Kv0/edit?usp=sharing)
 
-[Venue for paper](https://www.eval.org/page/evaluation-2019-theme)
+
+
+## NRT Sources
+- [NRT 2018 Evaluation Meeting](https://nrtevaluator.wordpress.com/2018/12/08/nrt-annual-meeting-2018-evaluation-challenges-continued/)
+- [AEA Conference - Venue for paper](https://www.eval.org/page/evaluation-2019-theme)
 
 ## Phase 1 (Year 1)
 ### Stage 1

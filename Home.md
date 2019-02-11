@@ -1,5 +1,5 @@
 ## NSF NRT - Planning
-`Last Modified`: 12/29/18
+`Last Modified`: 02/11/19
 
 [CNS Wiki site](https://github.com/cns-iu/center-management/wiki/NRT)
 
@@ -14,6 +14,7 @@
 ## NRT Sources
 - [NRT 2018 Evaluation Meeting](https://nrtevaluator.wordpress.com/2018/12/08/nrt-annual-meeting-2018-evaluation-challenges-continued/)
 - [AEA Conference - Venue for paper](https://www.eval.org/page/evaluation-2019-theme)
+- [NRT Affiliates Report on NRT conference from 2018](https://docs.google.com/document/d/10Von13ffxad7XzdzyMQw0H-U98v4h8HBnwrr3qed2mg/edit?usp=sharing)
 
 ## Phase 1 (Year 1)
 ### Stage 1

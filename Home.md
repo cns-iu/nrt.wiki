@@ -11,7 +11,7 @@
 
 
 ## Bill's Visit
-(Visit Schedule)[https://docs.google.com/document/d/16nsO7yOOdSBw5iQSTHHOqepjdJtw18rvWNkWwHsNJ6o/edit?usp=sharing]
+[Visit Schedule](https://docs.google.com/document/d/16nsO7yOOdSBw5iQSTHHOqepjdJtw18rvWNkWwHsNJ6o/edit?usp=sharing)
 
 ## NRT Sources
 - [NRT 2018 Evaluation Meeting](https://nrtevaluator.wordpress.com/2018/12/08/nrt-annual-meeting-2018-evaluation-challenges-continued/)
